@@ -1,0 +1,12 @@
+disorganized list of information:
+- you can drag the window by clicking anywhere in it
+- while the window is focused, type digits in the current base to add them to the equation. decimal places will work as well if you enter a `.`
+- while there is only one number (the "left operand"), you can press any of the following to set the operation and create the "right operand":
+- - `+` for addition
+- - `-` for subtraction
+- - `*` for multiplication
+- - `/` for division
+- - `%` for remainder
+- when there is a full equation, with both operands, you can press enter to evaluate the equation. the result will appear in the left operand of a new equation. if nothing happens, the equation is invalid somehow and cant be evaluated (divide by 0, overflow, etc).
+- [Commands reference](https://github.com/o7Moon/minicalc/wiki/Commands)
+- [Variables reference](https://github.com/o7Moon/minicalc/wiki/Variables)
