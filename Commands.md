@@ -36,12 +36,12 @@ closes minicalc.
 ### aliases
 - `write`
 ## description
-writes all variables to the variable file. 
+writes all variables to the [variable file](https://github.com/o7Moon/minicalc/wiki/Variables). 
 # `r`
 ### aliases
 - `read`
 ## description
-reads all variables from the variable file.
+reads all variables from the [variable file](https://github.com/o7Moon/minicalc/wiki/Variables).
 # `c`
 ### aliases
 - `clear`
@@ -49,7 +49,7 @@ reads all variables from the variable file.
 clears all variables in-memory.
 # `wq`
 ## description
-writes all variables to the variables file and then closes minicalc.
+writes all variables to the [variables file](https://github.com/o7Moon/minicalc/wiki/Variables) and then closes minicalc.
 # `t`
 ### aliases
 - `top`
