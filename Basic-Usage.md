@@ -9,4 +9,6 @@ disorganized list of information:
 - - `%` for remainder
 - when there is a full equation, with both operands, you can press enter to evaluate the equation. the result will appear in the left operand of a new equation. if nothing happens, the equation is invalid somehow and cant be evaluated (divide by 0, overflow, etc).
 - [Commands reference](https://github.com/o7Moon/minicalc/wiki/Commands)
-- [Variables reference](https://github.com/o7Moon/minicalc/wiki/Variables)
+- you can run the command `:t` or `:top` to keep the window always-on-top, especially useful if you are mainly working in in another program which would otherwise cover minicalc.
+- you can run `:x` for hex, `:b` for binary, and `:d` for decimal. you may also prefer the aliases `:b16`, `:b2`, and `:b10`.
+- variables are useful for storing your work for later -> [Variables reference](https://github.com/o7Moon/minicalc/wiki/Variables)
