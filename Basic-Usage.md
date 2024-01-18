@@ -1,6 +1,6 @@
 disorganized list of information:
 - you can drag the window by clicking anywhere in it
-- while the window is focused, type digits in the current base to add them to the equation. decimal places will work as well if you enter a `.`
+- while the window is focused, type digits in the current base to add them to the equation. fractional places will work as well if you enter a `.`
 - while there is only one number (the "left operand"), you can press any of the following to set the operation and create the "right operand":
 - - `+` for addition
 - - `-` for subtraction
